@@ -6,6 +6,8 @@ Built for HR leaders, transformation consultants, and pre-sales teams who need t
 
 ---
 
+[**Explore the value navigator**](https://sahirvhora.github.io/sf-value-navigator/)
+
 ## What it does
 
 1. **Pick your industry** - choose from 12 sectors, each pre-loaded with 11-12 pain points HR leaders in that space raise most often
